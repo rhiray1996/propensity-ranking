@@ -1,5 +1,7 @@
 # Propensity ranking
 
+[![tests](https://github.com/rhiray1996/propensity-ranking/actions/workflows/tests.yml/badge.svg)](https://github.com/rhiray1996/propensity-ranking/actions/workflows/tests.yml)
+
 Who should a bank phone first when it cannot phone everyone? This project ranks customers from a
 public dataset and measures how many sales each way of choosing would have found.
 
@@ -7,21 +9,16 @@ public dataset and measures how many sales each way of choosing would have found
 
 This is a personal project on public data. It uses no data or code from any employer.
 
-## Run it
+## Main result
 
-Tested with Python 3.14.
+A model retrained every month found 655 sales, against 574 for the same model trained once. A simple
+rule with no model, calling past buyers first, found 642. The model's lead over that rule could be
+chance.
 
-```
-pip install -r requirements.txt
-python -m pytest -q
-python -m propensity_ranking.select    # step 1: choose a model, using calls up to May 2009
-python -m propensity_ranking.run       # step 2: final test, June 2009 to November 2010
-python -m propensity_ranking.compare   # step 3: could the difference be chance?
-```
-
-The first run downloads about 1 MB from the UCI Machine Learning Repository and checks that it is
-the exact file these results came from. Results are saved in `results/results.json`. Run step 3
-after step 2, because step 2 rewrites that file.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/chart-dark.svg">
+  <img src="docs/chart-light.svg" width="640" alt="Bar chart. Sales found from the same 993 calls: random 442, model trained once 574, past buyers first with no model 642, model retrained monthly 655.">
+</picture>
 
 ## Results
 
@@ -44,6 +41,22 @@ rank customers and not to predict sales totals.
 - Customers are ranked within a month, so a model gets no credit for spotting good months.
 - `duration` and `campaign` are left out. They are known only after the calls.
 - `month` is left out as an input. It is used only to put rows in time order.
+
+## Run it
+
+Tested with Python 3.14.
+
+```
+pip install -r requirements.txt
+python -m pytest -q
+python -m propensity_ranking.select    # step 1: choose a model, using calls up to May 2009
+python -m propensity_ranking.run       # step 2: final test, June 2009 to November 2010
+python -m propensity_ranking.compare   # step 3: could the difference be chance?
+```
+
+The first run downloads about 1 MB from the UCI Machine Learning Repository and checks that it is
+the exact file these results came from. Results are saved in `results/results.json`. Run step 3
+after step 2, because step 2 rewrites that file.
 
 ## Files
 

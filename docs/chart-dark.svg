@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224" width="640" height="224" role="img" aria-label="Retraining each month beats training once. Random (expected): 442, Model trained once: 574, Past buyers first, no model: 642, Model retrained monthly: 655" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="0" y="22" font-size="19" font-weight="600" fill="#efefef">Retraining each month beats training once</text>
+<text x="0" y="46" font-size="15" fill="#9aa4af">Sales found from the same 993 calls, June 2009 to November 2010</text>
+<text x="256" y="86" text-anchor="end" font-size="16" fill="#efefef">Random (expected)</text>
+<path d="M268 68H459.7a4 4 0 0 1 4 4V88a4 4 0 0 1 -4 4H268z" fill="#59636e"/>
+<text x="471.7" y="86" font-size="16" fill="#efefef">442</text>
+<text x="256" y="124" text-anchor="end" font-size="16" fill="#efefef">Model trained once</text>
+<path d="M268 106H518.2a4 4 0 0 1 4 4V126a4 4 0 0 1 -4 4H268z" fill="#59636e"/>
+<text x="530.2" y="124" font-size="16" fill="#efefef">574</text>
+<text x="256" y="162" text-anchor="end" font-size="16" fill="#efefef">Past buyers first, no model</text>
+<path d="M268 144H548.3a4 4 0 0 1 4 4V164a4 4 0 0 1 -4 4H268z" fill="#59636e"/>
+<text x="560.3" y="162" font-size="16" fill="#efefef">642</text>
+<text x="256" y="200" text-anchor="end" font-size="16" font-weight="600" fill="#efefef">Model retrained monthly</text>
+<path d="M268 182H554.1a4 4 0 0 1 4 4V202a4 4 0 0 1 -4 4H268z" fill="#338ced"/>
+<text x="566.1" y="200" font-size="16" font-weight="600" fill="#efefef">655</text>
+<path d="M268 62V214" stroke="#30363d"/>
+</svg>
